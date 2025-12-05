@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access>
+  <section name="component">
+    <action name="core.admin" title="JLIB_RULES_RULES_ADMIN" description="JLIB_RULES_RULES_ADMIN_DESC" />
+    <action name="core.manage" title="JLIB_RULES_RULES_MANAGE" description="JLIB_RULES_RULES_MANAGE_DESC" />
+    <action name="core.create" title="JLIB_RULES_RULES_CREATE" description="JLIB_RULES_RULES_CREATE_DESC" />
+    <action name="core.edit" title="JLIB_RULES_RULES_EDIT" description="JLIB_RULES_RULES_EDIT_DESC" />
+    <action name="core.edit.state" title="JLIB_RULES_RULES_EDIT_STATE" description="JLIB_RULES_RULES_EDIT_STATE_DESC" />
+    <action name="core.delete" title="JLIB_RULES_RULES_DELETE" description="JLIB_RULES_RULES_DELETE_DESC" />
+  </section>
+</access>

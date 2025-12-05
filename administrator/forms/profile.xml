@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+  <fieldset name="basic">
+    <field name="name" type="text" label="COM_STAFF_FIELD_NAME_LABEL" required="true" />
+    <field name="alias" type="text" label="COM_STAFF_FIELD_ALIAS_LABEL" />
+    <field name="catid" type="category" extension="com_staff" label="COM_STAFF_FIELD_CATID_LABEL" />
+    <field name="position" type="text" label="COM_STAFF_FIELD_POSITION_LABEL" />
+    <field name="department" type="text" label="COM_STAFF_FIELD_DEPARTMENT_LABEL" />
+    <field name="email" type="email" label="COM_STAFF_FIELD_EMAIL_LABEL" />
+    <field name="phone" type="text" label="COM_STAFF_FIELD_PHONE_LABEL" />
+    <field name="photo" type="media" label="COM_STAFF_FIELD_PHOTO_LABEL" />
+    <field name="bio" type="editor" label="COM_STAFF_FIELD_BIO_LABEL" />
+  </fieldset>
+
+  <fieldset name="publishing" label="JGLOBAL_FIELDSET_PUBLISHING">
+    <field name="published" type="list" label="COM_STAFF_FIELD_PUBLISHED_LABEL" default="1">
+      <option value="1">JPUBLISHED</option>
+      <option value="0">JUNPUBLISHED</option>
+    </field>
+    <field name="access" type="accesslevel" label="COM_STAFF_FIELD_ACCESS_LABEL" />
+    <field name="language" type="contentlanguage" label="JFIELD_LANGUAGE_LABEL" />
+  </fieldset>
+</form>

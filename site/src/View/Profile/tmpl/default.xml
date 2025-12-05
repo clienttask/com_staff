@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+  <layout title="COM_STAFF_PROFILES" />
+  <fields name="params">
+    <fieldset name="basic">
+      <field name="category_id" type="category" extension="com_staff" label="Category" />
+    </fieldset>
+  </fields>
+</metadata>

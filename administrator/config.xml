@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <fieldset name="component" label="COM_STAFF_TITLE">
+    <field name="show_email" type="radio" default="0" label="Show Email">
+      <option value="0">Hide</option>
+      <option value="1">Show</option>
+    </field>
+  </fieldset>
+</config>

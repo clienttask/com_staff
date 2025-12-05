@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="6.0" method="upgrade">
+  <name>com_staff</name>
+  <author>Your Name</author>
+  <creationDate>2025-12-05</creationDate>
+  <version>0.0.1</version>
+  <description>Staff profiles management component</description>
+  <namespace path="src">Joomla\Component\Staff</namespace>
+
+  <!-- Admin section -->
+  <administration>
+    <menu>com_staff</menu>
+    <submenu>
+      <menu link="index.php?option=com_staff&amp;view=profiles">Profiles</menu>
+    </submenu>
+
+    <files>
+      <folder>administrator</folder>
+      <folder>site</folder>
+    </files>
+
+    <languages>
+      <language tag="en-GB">administrator/language/en-GB/en-GB.com_staff.ini</language>
+      <language tag="en-GB">administrator/language/en-GB/en-GB.com_staff.sys.ini</language>
+    </languages>
+  </administration>
+
+  <!-- Site section -->
+  <site>
+    <files>
+      <folder>site</folder>
+    </files>
+    <languages>
+      <language tag="en-GB">site/language/en-GB/en-GB.com_staff.ini</language>
+    </languages>
+  </site>
+
+  <!-- SQL install/uninstall -->
+  <install>
+    <sql>
+      <file driver="mysql" charset="utf8">administrator/sql/install.mysql.utf8.sql</file>
+    </sql>
+  </install>
+
+  <uninstall>
+    <sql>
+      <file driver="mysql" charset="utf8">administrator/sql/uninstall.mysql.utf8.sql</file>
+    </sql>
+  </uninstall>
+
+  <updates>
+    <schemas>
+      <schema version="0.0.2">administrator/sql/updates/mysql/0.0.2.sql</schema>
+    </schemas>
+  </updates>
+
+  <!-- Config -->
+  <config>
+    <fields>
+      <fieldset name="component">
+        <field name="show_email" type="radio" default="0" label="Show Email" description="Show staff email on frontend">
+          <option value="0">Hide</option>
+          <option value="1">Show</option>
+        </field>
+      </fieldset>
+    </fields>
+  </config>
+</extension>
